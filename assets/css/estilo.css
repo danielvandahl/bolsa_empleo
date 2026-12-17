@@ -1,0 +1,60 @@
+:root {
+  --petroleo: #123c48;
+  --petroleo-osc: #0b2a33;
+  --amarillo: #f2b705;
+  --papel: #f5f6f3;
+  --tinta: #1d2a2f;
+  --linea: #d6dcdb;
+  --bs-body-font-family: 'Archivo', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --bs-body-color: var(--tinta);
+  --bs-body-bg: var(--papel);
+  --bs-link-color: #0f5f73;
+  --bs-link-hover-color: var(--petroleo);
+}
+body { font-feature-settings: 'tnum'; }
+h1, h2, h3, h4 { font-weight: 700; letter-spacing: -.01em; }
+
+.navbar-marca { background: var(--petroleo); border-bottom: 4px solid var(--amarillo); }
+.navbar-marca .navbar-brand { font-weight: 800; letter-spacing: -.02em; color: #fff; }
+.navbar-marca .nav-link { color: #d4e3e6; }
+.navbar-marca .nav-link:hover, .navbar-marca .nav-link.active { color: #fff; }
+
+.btn-primary { --bs-btn-bg: var(--petroleo); --bs-btn-border-color: var(--petroleo);
+  --bs-btn-hover-bg: var(--petroleo-osc); --bs-btn-hover-border-color: var(--petroleo-osc);
+  --bs-btn-active-bg: var(--petroleo-osc); --bs-btn-active-border-color: var(--petroleo-osc); }
+.btn-acento { --bs-btn-bg: var(--amarillo); --bs-btn-border-color: var(--amarillo); --bs-btn-color: #1b1500;
+  --bs-btn-hover-bg: #ffc61f; --bs-btn-hover-border-color: #ffc61f; --bs-btn-hover-color: #1b1500;
+  --bs-btn-active-bg: #d9a400; --bs-btn-active-color: #1b1500; font-weight: 600; }
+:focus-visible { outline: 3px solid var(--amarillo); outline-offset: 2px; }
+
+/* Portada */
+.portada { background: var(--petroleo); color: #fff; padding: 3.5rem 0 3rem; }
+.portada h1 { font-size: clamp(2rem, 5vw, 3.2rem); max-width: 18ch; }
+.portada p { color: #cfe0e4; max-width: 52ch; font-size: 1.1rem; }
+.filtro-barra { background: #fff; border-radius: .5rem; padding: .75rem; box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.18); }
+
+/* Vacantes */
+.vacante { background: #fff; border: 1px solid var(--linea); border-left: 5px solid var(--petroleo);
+  border-radius: .35rem; padding: 1.25rem 1.4rem; height: 100%; display: flex; flex-direction: column; }
+.vacante:hover { border-left-color: var(--amarillo); }
+.vacante h2 { font-size: 1.25rem; margin-bottom: .25rem; }
+.vacante .meta { color: #52666c; font-size: .92rem; }
+.vacante .resumen { color: #3a4a50; flex-grow: 1; margin: .75rem 0 1rem; }
+.etiqueta-area { display: inline-block; background: #e3eef0; color: var(--petroleo); font-size: .8rem;
+  padding: .15rem .55rem; border-radius: .25rem; }
+.lista-vacante { padding-left: 1.2rem; margin-bottom: 0; }
+.lista-vacante li { margin-bottom: .3rem; }
+.bloque-vacante { background: #fff; border: 1px solid var(--linea); border-radius: .35rem; padding: 1.25rem 1.5rem; }
+.bloque-vacante h2 { font-size: 1.1rem; margin-bottom: .75rem; }
+
+/* Formularios */
+.tarjeta-form { background: #fff; border: 1px solid var(--linea); border-radius: .35rem; padding: 1.75rem; }
+.form-label { font-weight: 600; }
+.pie { color: #5b6c71; font-size: .9rem; border-top: 1px solid var(--linea); }
+.trampa { position: absolute; left: -9999px; }
+
+/* Panel RH */
+.kpi { background: #fff; border: 1px solid var(--linea); border-radius: .35rem; padding: 1rem 1.25rem; }
+.kpi .num { font-size: 2.2rem; font-weight: 800; line-height: 1; color: var(--petroleo); }
+.table-rh th { font-size: .85rem; color: #52666c; font-weight: 600; white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
